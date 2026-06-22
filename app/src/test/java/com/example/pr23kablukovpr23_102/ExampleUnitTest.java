@@ -1,4 +1,4 @@
-package com.example.pr23kablukovpr23_102;
+package com.example.pr23erokhinpr23_102;
 
 import org.junit.Test;
 

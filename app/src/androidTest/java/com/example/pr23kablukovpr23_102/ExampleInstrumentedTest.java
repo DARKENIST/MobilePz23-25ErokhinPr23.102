@@ -1,4 +1,4 @@
-package com.example.pr23kablukovpr23_102;
+package com.example.pr23erokhinpr23_102;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.example.pr23kablukovpr23_102", appContext.getPackageName());
+        assertEquals("com.example.pr23erokhinpr23_102", appContext.getPackageName());
     }
 }

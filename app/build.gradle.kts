@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.pr23kablukovpr23_102"
+    namespace = "com.example.pr23erokhinpr23_102"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.pr23kablukovpr23_102"
+        applicationId = "com.example.pr23erokhinpr23_102"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
